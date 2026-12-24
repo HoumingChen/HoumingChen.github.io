@@ -8,7 +8,7 @@ After updating and exporting that DOCX, synchronize its readable web view and PD
 python3 tools/sync_resume.py
 ```
 
-The CV page reads `_includes/resume-content.html`, generated from that same DB DOCX; the legacy `_data/cv-data.yml` is no longer its content source. The generator preserves the integrated research/citation structure and turns links to this website into relative links for local review. Do not edit the generated HTML independently. Publication status on the homepage is maintained in `_data/publications.yml`. On November 20, 2026, ConStruM was updated to **SIGMOD 2027 (accepted)** and ranking stability to **under revision for PVLDB**, matching the main resume. The undergraduate biography now uses the verified double-major/honors wording. The owner reviewed the local preview and approved these updates for publication on November 20, 2026.
+The CV page reads `_includes/resume-content.html`, generated from that same DB DOCX; the legacy `_data/cv-data.yml` is no longer its content source. The generator preserves the integrated research/citation structure and turns links to this website into relative links for local review. Do not edit the generated HTML independently. Publication status on the homepage is maintained in `_data/publications.yml`. The main resume lists ConStruM as **SIGMOD 2027 (accepted)** and The General Stability of Ranking as **VLDB 2027 (accepted)**. The undergraduate biography now uses the verified double-major/honors wording. The owner approved the original CV and portfolio layout on November 20, 2026.
 
 ## Local project portfolio
 
